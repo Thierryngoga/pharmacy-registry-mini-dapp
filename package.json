@@ -1,0 +1,24 @@
+{
+  "name": "pharmacy-registry-mini-dapp",
+  "version": "1.0.0",
+  "description": "Assignment 2.7 Web3 mini dApp",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node --hostname 127.0.0.1",
+    "deploy": "hardhat run scripts/deploy.cjs --network localhost",
+    "serve": "node scripts/serve.cjs"
+  },
+  "keywords": [],
+  "author": "Thierry Ngoga (BTI-20260389)",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "ethers": "6.17.0",
+    "hardhat": "2.26.3",
+    "solc": "0.8.20",
+    "solidity-coverage": "0.8.16"
+  }
+}

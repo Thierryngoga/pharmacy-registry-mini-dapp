@@ -1,0 +1,21 @@
+{
+  "provider": "Test-only EIP-1193 bridge to real local Hardhat RPC; no MetaMask",
+  "chainId": 31337,
+  "contract": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "checks": [
+    "App loaded",
+    "Wrong network blocked",
+    "Wallet connected and authorized",
+    "Issue form with file",
+    "User rejection handled",
+    "Pending transaction",
+    "Mined record and event",
+    "Matching document verified",
+    "Tampered document rejected",
+    "On-chain event history"
+  ],
+  "issue": "Record issued successfully\nBlock: 4 \u00b7 Gas: 118604\nTransaction: 0x5fa605a888c44fac0049301b6ea4b26cde4c4a500fc8a8c84523dc1478b074c8\nRecord ID: 0xed4a86770bdfee943cae0544dd58de747c696bcb9c35693f9edb38c801f5f191\nSHA-256: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac",
+  "verify": "\u2713 Valid document\nFile hash matches an active record.\nSHA-256: 0xde6f0ead6e94827b9cea7a473a89df7f543f6557183ee1a93724d971b7458eac\nRecord ID: 0xed4a86770bdfee943cae0544dd58de747c696bcb9c35693f9edb38c801f5f191",
+  "tampered": "\u2715 Invalid document\nFile hash does not match.\nSHA-256: 0x7bd536bbd3c8d4de9f0d65b0e3a4282ac0461ba4574ba3baf3800e95547ee4cf\nRecord ID: 0xed4a86770bdfee943cae0544dd58de747c696bcb9c35693f9edb38c801f5f191",
+  "events": "RecordIssued\t0xed4a8677\u2026f5f191\t4\t0x5fa605a8\u2026b074c8\nIssuerAdded\t0x70997970\u2026dc79C8\t3\t0x300a1ded\u2026d32ca6\nIssuerAdded\t0xf39Fd6e5\u2026b92266\t2\t0x8461f22b\u2026d45b91"
+}

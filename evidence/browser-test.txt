@@ -1,0 +1,10 @@
+PASS: App loaded
+PASS: Wrong network blocked
+PASS: Wallet connected and authorized
+PASS: Issue form with file
+PASS: User rejection handled
+PASS: Pending transaction
+PASS: Mined record and event
+PASS: Matching document verified
+PASS: Tampered document rejected
+PASS: On-chain event history
